@@ -7,6 +7,9 @@ const baseURL = `http://localhost:5050`;
 const testDir = defineBddConfig({
   features: 'features/*.feature',
   steps: 'features/steps/*.ts',
+  lockFile: true,
+  sourceMaps: true,
+  useStepIndex: true,
 });
 
 export default defineConfig({

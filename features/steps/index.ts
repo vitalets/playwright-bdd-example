@@ -9,12 +9,12 @@ When('I click the first user', async ({ page }) => {
   await page.getByTestId('user-row').first().click();
 });
 
-Then('I see heading {string}', async ({ page }, text: string) => {
+Then('I see heading {string}', { bddExpr: true }, async ({ page }, text) => {
   await expect(page.getByRole('heading', { name: text })).toBeVisible();
 });
 
-Then('I see {int} users in the table', async ({ page }, count: number) => {
-  await expect(page.getByTestId('user-row')).toHaveCount(count);
+Then('I see :count{int} users in the table', { bddExpr: true }, async ({ page, $step }) => {
+  await expect(page.getByTestId('user-row')).toHaveCount($step.params.count);
 });
 
 Then('I see the name {string}', async ({ page }, name: string) => {
