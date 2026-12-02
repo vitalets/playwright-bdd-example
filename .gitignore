@@ -32,3 +32,5 @@ build-archive.log
 
 # playwright-bdd
 **/.features-gen/**/*.spec.js
+.playwright-cli/
+recordings/

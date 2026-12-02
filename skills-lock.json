@@ -1,11 +1,18 @@
 {
-  "version": 1,
   "skills": {
     "playwright-bdd": {
-      "source": "vitalets/playwright-bdd",
-      "sourceType": "github",
+      "computedHash": "1a6e3ad3beb2f5a1e7186041620cb1b453a7f3fd93f0c2f70b4a3461ed086caf",
       "skillPath": "skills/playwright-bdd/SKILL.md",
-      "computedHash": "9196e812a7fbe1a4bb5c6bfce9fa55f59c3a4a13b6ec1162c60935400fb313d3"
+      "source": "vitalets/playwright-bdd",
+      "sourceType": "github"
+    },
+    "playwright-presenter": {
+      "commit": "9729c1860e5c8f5167ca7cad3ed748694d58a1f0",
+      "computedHash": "1b69cf496d1a625e40527e35eceeee9e3d8df4d67a8d432fbf4262b9b97648ca",
+      "skillPath": "skills/playwright-presenter/SKILL.md",
+      "source": "vitalets/playwright-presenter",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
