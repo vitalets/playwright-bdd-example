@@ -1,9 +1,6 @@
 import { defineConfig, devices } from '@playwright/test';
 import { defineBddConfig, cucumberReporter } from 'playwright-bdd';
 
-// keep in sync with the --port in the "dev"/"preview" scripts in package.json
-const baseURL = `http://localhost:5050`;
-
 const testDir = defineBddConfig({
   features: 'features/*.feature',
   steps: 'features/steps/*.ts',
@@ -22,14 +19,14 @@ export default defineConfig({
     ['html', { open: 'never' }],
   ],
   use: {
-    baseURL,
     screenshot: 'on',
     trace: 'on',
   },
   webServer: {
-    command: 'npm run dev',
-    url: baseURL,
-    reuseExistingServer: !process.env.CI,
+    command: 'npm run dev:vite',
+    wait: {
+      stdout: /\bLocal:[ \t]+(?<vite_url>https?:\/\/\S+)[ \t]*\r?\n/,
+    },
   },
   projects: [
     {

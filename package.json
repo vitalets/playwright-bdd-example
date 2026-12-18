@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "scripts": {
     "dev:bdd": "npx bddgen --watch",
-    "dev:vite": "vite --port 5050 --strictPort",
+    "dev:vite": "vite",
     "dev": "run-p dev:*",
     "test": "npx bddgen && npx playwright test",
     "build": "vite build",
